@@ -1,0 +1,646 @@
+.swiper_intro {
+  margin: 93px auto;
+  width: 100%;
+  height: 720px;
+}
+.swiper-slide-intro {
+  background-size: cover;
+  background-position: center;
+}
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+.swiper_intro .swiper-button-next {
+  color: transparent;
+}
+.swiper_intro .swiper-button-prev {
+  color: transparent;
+}
+.swiper_intro .swiper-button-next:hover {
+  color: black;
+}
+.swiper_intro .swiper-button-prev:hover {
+  color: black;
+}
+.swiper-pagination-bullet-active {
+  background: black !important;
+}
+
+.slide-content {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+  padding: 50px;
+}
+.slide-content-desc {
+  font-size: 20px;
+  font-weight: 100;
+  margin: 0;
+  max-width: 500px;
+}
+.slide-content-btn {
+  width: 200px;
+  padding: 5px;
+  color: white;
+  text-align: start;
+  border: none;
+  font-size: 20px;
+  background: transparent;
+  font-weight: bolder;
+  font-style: oblique;
+  border-radius: 5px;
+  transition: background 0.4s, color 0.4s;
+}
+.slide-content-btn:hover {
+  background: black;
+  color: #fff;
+  transition: 0.4s;
+}
+
+.new-collection {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.slider-container-title {
+  font-size: 35px;
+  margin-left: 0;
+  color: black;
+}
+.slide-nc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.slide-nc p {
+  font-size: medium;
+  font-weight: 100;
+  margin: 0;
+}
+.swiper-nc {
+  width: 320px;
+  height: 300px;
+  padding: 50px;
+}
+.swiperSlide-nc {
+  background-color: #f5f4f0;
+  display: flex;
+  gap: 100px;
+}
+.nc-img img {
+  padding-top: 10px;
+  width: 100%;
+  height: 200px;
+  background-position: center;
+  background-size: cover;
+}
+.slide-nc-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 13px;
+  color: black;
+  padding: 15px;
+}
+.slide-nc-content:hover {
+  color: #928d79;
+}
+.slider-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.slider-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.slider-controls button {
+  color: black;
+  font-size: 33px;
+  background: none;
+  border: none;
+}
+.slider-controls button:hover {
+  color: grey;
+}
+.sliders {
+  display: flex;
+  gap: 20px;
+}
+.swiper-nc {
+  min-width: 1200px;
+  height: 100%;
+}
+
+.slider-container-title::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: black;
+  transition: 0.3s;
+}
+.slider-container-title {
+  position: relative;
+}
+.slider-container-title:hover::before {
+  width: 100%;
+}
+.ns-all {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.ns-all a {
+  color: black;
+}
+.ns-all a:hover {
+  color: grey;
+}
+
+#sales-slider-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 20px;
+  margin-bottom: 100px;
+}
+
+.main-slider {
+  width: 100%;
+  height: 650px;
+  position: relative;
+  border-radius: 8px;
+}
+
+.thumb-slider {
+  height: 100px;
+  box-sizing: border-box;
+  padding: 20px 0;
+}
+
+.thumb-slider .swiper-slide {
+  width: 25%;
+  height: 100%;
+  opacity: 0.2;
+  cursor: pointer;
+}
+
+.thumb-slider .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.sales-img,
+.slide-content {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.sales-title {
+  color: black;
+  font-size: 30px;
+  position: relative;
+  font-weight: 500;
+  text-align: center;
+}
+
+#about {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 0;
+  background: black;
+  border-radius: 8px;
+}
+.about-title {
+  color: white;
+  padding: auto;
+  text-align: center;
+  font-size: 28px;
+}
+.about-desc {
+  color: white;
+  font-size: 20px;
+  padding: 20px;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+.instagram-link {
+  color: white;
+  font-size: 20px;
+  font-weight: 100;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+#delivery {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 20px;
+  padding-top: 90px;
+  margin-bottom: 110px;
+}
+.delivery-swiper {
+  width: 100%;
+  height: 650px;
+  position: relative;
+  border-radius: 8px;
+}
+.delivery-slide {
+  font-size: 18px;
+  color: #fff;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  padding: 40px 60px;
+}
+.parallax-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 130%;
+  height: 100%;
+  background-position: center;
+}
+
+.delivery-slide .title {
+  font-size: 41px;
+  font-weight: 300;
+  padding: 15px;
+}
+
+.delivery-slide .subtitle {
+  font-size: 25px;
+  padding: 15px;
+}
+
+.delivery-slide .text {
+  font-size: 18px;
+  padding: 15px;
+  max-width: 400px;
+  line-height: 1.3;
+}
+.delivery-title {
+  color: black;
+  padding: auto;
+  text-align: center;
+}
+
+.footer {
+  padding: 20px 10%;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 20px;
+  background: black;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-content {
+  width: 290px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+.phone {
+  color: white;
+  width: 200px;
+  font-size: 20px;
+  font-weight: 100;
+  text-wrap: wrap;
+}
+.logo-foot {
+  display: flex;
+  align-items: center;
+  font-size: 32px;
+  color: white;
+  margin-bottom: 0;
+  transition: all 0.3s ease;
+}
+.logo-foot:hover {
+  transform: scale(1.1); /* Увеличиваем элемент */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Добавляем тень */
+}
+.whatsapp-link {
+  color: white;
+  font-size: 20px;
+  font-weight: 100;
+  text-align: center;
+}
+.telegram-link {
+  color: white;
+  font-size: 20px;
+  font-weight: 100;
+  text-align: center;
+}
+.footer-links-abnout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links-abnout a {
+  color: white;
+  font-size: 20px;
+  font-weight: 100;
+}
+.footer-links-abnout h2 {
+  color: white;
+  padding: 0;
+  margin: 0;
+}
+.whatsapp-link,
+.instagram-link,
+.telegram-link {
+  transition: 0.4s;
+}
+
+.whatsapp-link:hover,
+.instagram-link:hover,
+.telegram-link:hover {
+  color: rgb(204, 228, 181);
+}
+.footer a:hover {
+  color: rgb(204, 228, 181);
+}
+
+/* Общие стили остаются без изменений */
+
+/* Адаптация для планшетов (ширина экрана до 768px) */
+@media (max-width: 768px) {
+  .swiper_intro {
+    height: 500px; /* Уменьшаем высоту для планшетов */
+  }
+
+  .slide-content {
+    padding: 20px; /* Уменьшаем отступы */
+    gap: 15px;
+  }
+
+  .slide-content-desc {
+    font-size: 18px; /* Уменьшаем размер текста */
+  }
+
+  .slide-content-btn {
+    font-size: 18px; /* Уменьшаем размер кнопки */
+    width: 150px; /* Уменьшаем ширину кнопки */
+  }
+
+  .new-collection {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    gap: 20px;
+  }
+
+  .slider-container-title {
+    font-size: 28px; /* Уменьшаем размер заголовка */
+  }
+
+  .swiper-nc {
+    width: 100%; /* Делаем ширину адаптивной */
+    height: auto; /* Высота будет зависеть от содержимого */
+  }
+
+  .footer {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-content {
+    width: 100%; /* Делаем ширину адаптивной */
+    text-align: center; /* Центрируем текст */
+  }
+}
+
+/* Адаптация для мобильных устройств (ширина экрана до 480px) */
+@media (max-width: 480px) {
+  .swiper_intro {
+    height: 300px; /* Еще больше уменьшаем высоту */
+  }
+
+  .slide-content {
+    padding: 10px; /* Уменьшаем отступы */
+    gap: 10px;
+  }
+
+  .slide-content-desc {
+    font-size: 16px; /* Уменьшаем размер текста */
+  }
+
+  .slide-content-btn {
+    font-size: 16px; /* Уменьшаем размер кнопки */
+    width: 120px; /* Уменьшаем ширину кнопки */
+  }
+
+  .new-collection {
+    gap: 10px;
+  }
+
+  .slider-container-title {
+    font-size: 24px; /* Уменьшаем размер заголовка */
+  }
+
+  .swiper-nc {
+    width: 100%; /* Делаем ширину адаптивной */
+    height: auto; /* Высота будет зависеть от содержимого */
+  }
+
+  .footer {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-content {
+    width: 100%; /* Делаем ширину адаптивной */
+    text-align: center; /* Центрируем текст */
+  }
+
+  .phone {
+    font-size: 16px; /* Уменьшаем размер текста */
+  }
+
+  .logo-foot {
+    font-size: 24px; /* Уменьшаем размер логотипа */
+  }
+}
+/* Адаптация для экранов шириной до 425px */
+@media (max-width: 425px) {
+  .swiper_intro {
+    height: 280px; /* Уменьшаем высоту */
+  }
+
+  .slide-content {
+    padding: 10px; /* Уменьшаем отступы */
+    gap: 10px;
+  }
+
+  .slide-content-desc {
+    font-size: 14px; /* Уменьшаем размер текста */
+  }
+
+  .slide-content-btn {
+    font-size: 14px; /* Уменьшаем размер кнопки */
+    width: 100px; /* Уменьшаем ширину кнопки */
+  }
+
+  .new-collection {
+    gap: 10px;
+  }
+
+  .slider-container-title {
+    font-size: 22px; /* Уменьшаем размер заголовка */
+  }
+
+  .swiper-nc {
+    width: 100%; /* Делаем ширину адаптивной */
+    height: auto; /* Высота будет зависеть от содержимого */
+  }
+
+  .footer {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-content {
+    width: 100%; /* Делаем ширину адаптивной */
+    text-align: center; /* Центрируем текст */
+  }
+
+  .phone {
+    font-size: 14px; /* Уменьшаем размер текста */
+  }
+
+  .logo-foot {
+    font-size: 20px; /* Уменьшаем размер логотипа */
+  }
+}
+
+/* Адаптация для экранов шириной до 375px */
+@media (max-width: 375px) {
+  .swiper_intro {
+    height: 250px; /* Еще больше уменьшаем высоту */
+  }
+
+  .slide-content {
+    padding: 8px; /* Уменьшаем отступы */
+    gap: 8px;
+  }
+
+  .slide-content-desc {
+    font-size: 12px; /* Уменьшаем размер текста */
+  }
+
+  .slide-content-btn {
+    font-size: 12px; /* Уменьшаем размер кнопки */
+    width: 90px; /* Уменьшаем ширину кнопки */
+  }
+
+  .new-collection {
+    gap: 8px;
+  }
+
+  .slider-container-title {
+    font-size: 20px; /* Уменьшаем размер заголовка */
+  }
+
+  .swiper-nc {
+    width: 100%; /* Делаем ширину адаптивной */
+    height: auto; /* Высота будет зависеть от содержимого */
+  }
+
+  .footer {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer-content {
+    width: 100%; /* Делаем ширину адаптивной */
+    text-align: center; /* Центрируем текст */
+  }
+
+  .phone {
+    font-size: 12px; /* Уменьшаем размер текста */
+  }
+
+  .logo-foot {
+    font-size: 18px; /* Уменьшаем размер логотипа */
+  }
+}
+
+/* Адаптация для экранов шириной до 320px */
+@media (max-width: 320px) {
+  .swiper_intro {
+    height: 220px; /* Минимальная высота */
+  }
+
+  .slide-content {
+    padding: 5px; /* Минимальные отступы */
+    gap: 5px;
+  }
+
+  .slide-content-desc {
+    font-size: 10px; /* Минимальный размер текста */
+  }
+
+  .slide-content-btn {
+    font-size: 10px; /* Минимальный размер кнопки */
+    width: 80px; /* Минимальная ширина кнопки */
+  }
+
+  .new-collection {
+    gap: 5px;
+  }
+
+  .slider-container-title {
+    font-size: 18px; /* Минимальный размер заголовка */
+  }
+
+  .swiper-nc {
+    width: 100%; /* Делаем ширину адаптивной */
+    height: auto; /* Высота будет зависеть от содержимого */
+  }
+
+  .footer {
+    flex-direction: column; /* Перестраиваем элементы в колонку */
+    align-items: center;
+    gap: 5px;
+  }
+
+  .footer-content {
+    width: 100%; /* Делаем ширину адаптивной */
+    text-align: center; /* Центрируем текст */
+  }
+
+  .phone {
+    font-size: 10px; /* Минимальный размер текста */
+  }
+
+  .logo-foot {
+    font-size: 16px; /* Минимальный размер логотипа */
+  }
+}

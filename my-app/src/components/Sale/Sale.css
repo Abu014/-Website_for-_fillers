@@ -1,0 +1,64 @@
+.sale {
+  margin-top: 100px; /* Регулируйте значение в зависимости от высоты вашей шапки */
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sale-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.sale-text {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+.sale-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sale-item {
+  background: #f7f7fa;
+  border-left: 4px solid black;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+}
+
+.sale-item strong {
+  display: block;
+  margin-bottom: 6px;
+  color: black;
+  font-size: 1.1rem;
+}
+
+.sale-action {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.sale-btn {
+  display: inline-block;
+  background: #6c63ff;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 12px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(108, 99, 255, 0.08);
+}
+
+.sale-btn:hover {
+  background: #4b47b5;
+}

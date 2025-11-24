@@ -1,0 +1,84 @@
+.catalog-container {
+  font-family: "Oswald", sans-serif;
+
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding-top: 110px;
+}
+
+.catalog-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.catalog-select option:checked {
+  background-color: #007bff; /* Цвет фона выбранной опции */
+  color: white; /* Цвет текста выбранной опции */
+}
+.catalog-select option {
+  background-color: #f9f9f9; /* Цвет фона для опций */
+  color: #333; /* Цвет текста */
+}
+.select-item:hover {
+  background-color: rgba(224, 229, 231, 0.5);
+}
+
+.catalog-input,
+.catalog-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.catalog-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.catalog-title {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.catalog-category {
+  color: black;
+  margin-bottom: 5px;
+}
+
+.catalog-price {
+  color: black;
+  font-weight: bold;
+}
+
+.catalog-button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.catalog-img {
+  width: 220px;
+  height: 220px;
+}
+.catalog-link {
+  color: black;
+}
+.catalog-link:hover {
+  color: grey;
+}
+option:hover {
+  background-color: #b0b0b0; /* Цвет фона при наведении на опцию */
+}
