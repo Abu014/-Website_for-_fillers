@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/website-for-fillers/static/css/main.7d11b9cb.css",
+    "main.js": "/website-for-fillers/static/js/main.060846ad.js",
+    "index.html": "/website-for-fillers/index.html",
+    "main.7d11b9cb.css.map": "/website-for-fillers/static/css/main.7d11b9cb.css.map",
+    "main.060846ad.js.map": "/website-for-fillers/static/js/main.060846ad.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d11b9cb.css",
+    "static/js/main.060846ad.js"
+  ]
+}
